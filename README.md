@@ -1,70 +1,150 @@
-# Getting Started with Create React App
+# Shelea Plumbers
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Professional Plumbing Services in Cape Town, South Africa**
 
-## Available Scripts
+A modern, responsive website developed for Shelea Plumbers, providing residential and commercial plumbing services across Cape Town. The website is designed to establish a strong online presence, showcase plumbing services, generate qualified customer enquiries and make it easy for customers to request plumbing assistance.
 
-In the project directory, you can run:
+## About Shelea Plumbers
 
-### `npm start`
+Shelea Plumbers provides plumbing solutions for homeowners, property owners, businesses and construction projects across Cape Town.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+The website focuses on delivering a professional online experience through clear service information, accessible contact channels and a user-friendly interface.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Key Features
 
-### `npm test`
+- **Responsive Design:** Optimised for desktop, tablet and mobile devices.
+- **Service Pages:** Dedicated pages showcasing individual plumbing services.
+- **WhatsApp Integration:** Direct communication for customer enquiries and service requests.
+- **Direct Contact:** Easy access to the company's contact information.
+- **SEO Optimisation:** Search-engine-friendly page structures and metadata.
+- **Professional Branding:** Custom Shelea Plumbers logo, visual identity and consistent styling.
+- **Service Area Targeting:** Content targeting the Northern and Southern Suburbs of Cape Town.
+- **Navigation:** Simple and intuitive website navigation.
+- **Visual Content:** Professional images and videos showcasing plumbing-related services.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Services and Service Areas
 
-### `npm run build`
+Shelea Plumbers targets residential and commercial plumbing customers across the following areas:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Northern Suburbs
+- Bellville
+- Parow
+- Goodwood
+- Durbanville
+- Brackenfell
+- Kraaifontein
+- Kuils River
+- Edgemead
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Southern Suburbs
+- Claremont
+- Rondebosch
+- Newlands
+- Wynberg
+- Kenilworth
+- Plumstead
+- Constantia
+- Tokai
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Technology Stack
 
-### `npm run eject`
+The website is developed using:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- **React.js** – Frontend development.
+- **JavaScript** – Application functionality.
+- **HTML5** – Website structure.
+- **CSS3** – Styling and responsive layouts.
+- **React Router** – Client-side navigation.
+- **Lucide React** – Interface icons.
+- **WhatsApp Integration** – Customer communication.
+- **Git and GitHub** – Version control and source code management.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Project Structure
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```text
+shelea-plumbers/
+├── public/
+│   ├── videos/
+│   ├── shelea-logo.png
+│   ├── symbol.png
+│   ├── index.html
+│   └── manifest.json
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── App.js
+│   └── index.js
+├── .gitignore
+├── package.json
+├── package-lock.json
+└── README.md
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Getting Started
 
-## Learn More
+Follow these instructions to run the project locally.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Prerequisites
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- Node.js
+- npm
+- Git
 
-### Code Splitting
+### Installation
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+1. Clone the repository:
 
-### Analyzing the Bundle Size
+```bash
+git clone https://github.com/delacer/shelea-plumbers.git
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+2. Navigate into the project directory:
 
-### Making a Progressive Web App
+```bash
+cd shelea-plumbers
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+3. Install dependencies:
 
-### Advanced Configuration
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+4. Start the development server:
 
-### Deployment
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+The application should open at:
 
-### `npm run build` fails to minify
+```text
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## Business Objectives
+
+The website is designed to support the following business goals:
+
+- Generate more than 30 qualified customer enquiries per month.
+- Increase direct WhatsApp enquiries and telephone calls.
+- Attract residential and commercial plumbing projects.
+- Generate enquiries for plumbing installations in newly constructed houses.
+- Improve organic visibility in Google search results.
+- Build customer trust through professional branding and accessible information.
+
+## Contact
+
+**Shelea Plumbers**
+
+Location: Cape Town, Western Cape, South Africa.
+
+Phone / WhatsApp: +27 72 933 6594
+
+## Development
+
+This project is developed to strengthen Shelea Plumbers' digital presence and establish a sustainable source of organic customer enquiries through professional website design, search engine optimisation and conversion-focused functionality.
+
+---
+
+© 2026 Shelea Plumbers. All rights reserved.
