@@ -12,8 +12,6 @@ import {
   Wrench,
   Building2,
   HardHat,
-  Search,
-  ShieldCheck,
 } from "lucide-react";
 
 const services = [

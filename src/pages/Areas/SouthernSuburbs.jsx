@@ -13,7 +13,6 @@ import {
   Building2,
   HardHat,
   Home,
-  Search,
 } from "lucide-react";
 
 const services = [
