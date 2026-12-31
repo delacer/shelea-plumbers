@@ -268,3 +268,13 @@
     letter-spacing: -1px;
   }
 }
+.contact-form-error {
+  color: #d92727;
+  background: #fff1f1;
+  border: 1px solid #f2caca;
+  border-radius: 8px;
+  padding: 12px 15px;
+  margin: 12px 0;
+  font-size: 14px;
+  line-height: 1.5;
+}

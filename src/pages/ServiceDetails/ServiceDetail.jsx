@@ -18,6 +18,11 @@ function ServiceDetail() {
   if (!service) {
     return (
       <section className="service-not-found">
+        <SEO
+          title="Service Not Found | Shelea Plumbers"
+          description="The requested plumbing service page could not be found. Explore Shelea Plumbers' services in Cape Town."
+          path={`/services/${serviceSlug || ""}`}
+        />
         <h1>Service not found</h1>
         <p>The service page you requested could not be found.</p>
         <Link to="/services">View all services</Link>
@@ -34,15 +39,18 @@ function ServiceDetail() {
   return (
     <div className="service-detail-page">
       <SEO
-  title={`${service.title} in Cape Town | Shelea Plumbers`}
-  description={`${service.description} Contact Shelea Plumbers to discuss your ${service.title.toLowerCase()} requirements in Cape Town.`}
-/>
+        title={`${service.title} in Cape Town | Shelea Plumbers`}
+        description={`${service.description} Contact Shelea Plumbers to discuss your ${service.title.toLowerCase()} requirements in Cape Town.`}
+        path={`/services/${serviceSlug}`}
+      />
+
       <section className="service-detail-hero">
         <img
           className="service-detail-hero-image"
           src={service.image}
-          alt={`${service.title} stock photograph`}
+          alt={`${service.title} plumbing service in Cape Town`}
         />
+
         <div className="service-detail-hero-overlay"></div>
 
         <div className="service-detail-container service-detail-hero-content">
@@ -54,14 +62,17 @@ function ServiceDetail() {
             <span>{service.title}</span>
           </div>
 
-          <span className="service-detail-eyebrow">{service.eyebrow}</span>
+          <span className="service-detail-eyebrow">
+            {service.eyebrow}
+          </span>
+
           <h1>{service.heading}</h1>
           <p>{service.description}</p>
 
           <a
             href={whatsappLink}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="service-detail-primary-btn"
           >
             <MessageCircle size={18} />
@@ -77,6 +88,7 @@ function ServiceDetail() {
             <span className="service-detail-eyebrow">
               {service.title.toUpperCase()}
             </span>
+
             <h2>{service.introTitle}</h2>
             <p>{service.intro}</p>
           </div>
@@ -95,8 +107,12 @@ function ServiceDetail() {
       <section className="service-detail-content">
         <div className="service-detail-container service-detail-columns">
           <div className="service-detail-list-card">
-            <span className="service-detail-eyebrow">COMMON PROBLEMS</span>
+            <span className="service-detail-eyebrow">
+              COMMON PROBLEMS
+            </span>
+
             <h2>When should you enquire?</h2>
+
             <p>
               These are examples of problems and requirements related
               to this service.
@@ -113,8 +129,12 @@ function ServiceDetail() {
           </div>
 
           <div className="service-detail-list-card service-detail-scope-card">
-            <span className="service-detail-eyebrow">SERVICE SCOPE</span>
+            <span className="service-detail-eyebrow">
+              SERVICE SCOPE
+            </span>
+
             <h2>What you can discuss with us</h2>
+
             <p>
               Explain which of the following requirements apply to
               your property or project.
@@ -135,25 +155,32 @@ function ServiceDetail() {
       <section className="service-detail-process">
         <div className="service-detail-container service-detail-process-grid">
           <div>
-            <span className="service-detail-eyebrow">HOW TO GET STARTED</span>
+            <span className="service-detail-eyebrow">
+              HOW TO GET STARTED
+            </span>
+
             <h2>Help us understand your plumbing requirements.</h2>
             <p>{service.process}</p>
           </div>
 
           <div className="service-detail-process-card">
             <ClipboardList size={35} />
+
             <h3>Make your enquiry</h3>
+
             <p>
               Share the service you need, property location and
               relevant details.
             </p>
+
             <a
               href={whatsappLink}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="service-detail-primary-btn"
             >
-              Contact us <ArrowRight size={17} />
+              Contact us
+              <ArrowRight size={17} />
             </a>
           </div>
         </div>
@@ -162,8 +189,13 @@ function ServiceDetail() {
       <section className="service-detail-faq">
         <div className="service-detail-container">
           <div className="service-detail-faq-heading">
-            <span className="service-detail-eyebrow">FREQUENTLY ASKED QUESTIONS</span>
-            <h2>Questions about {service.title.toLowerCase()}?</h2>
+            <span className="service-detail-eyebrow">
+              FREQUENTLY ASKED QUESTIONS
+            </span>
+
+            <h2>
+              Questions about {service.title.toLowerCase()}?
+            </h2>
           </div>
 
           <div className="service-faq-list">
@@ -179,12 +211,17 @@ function ServiceDetail() {
 
       <section className="service-detail-related">
         <div className="service-detail-container">
-          <span className="service-detail-eyebrow">EXPLORE MORE</span>
+          <span className="service-detail-eyebrow">
+            EXPLORE MORE
+          </span>
+
           <h2>Related plumbing services</h2>
 
           <div className="service-related-grid">
             {service.related.map((slug) => {
               const relatedService = serviceData[slug];
+
+              if (!relatedService) return null;
 
               return (
                 <Link
@@ -204,8 +241,14 @@ function ServiceDetail() {
       <section className="service-detail-final-cta">
         <div className="service-detail-container service-final-cta-content">
           <div>
-            <span className="service-detail-eyebrow">SHELEA PLUMBERS</span>
-            <h2>Let's discuss your {service.title.toLowerCase()} requirements.</h2>
+            <span className="service-detail-eyebrow">
+              SHELEA PLUMBERS
+            </span>
+
+            <h2>
+              Let's discuss your {service.title.toLowerCase()} requirements.
+            </h2>
+
             <p>
               Contact us with your property location and a description
               of the work you need.
@@ -215,7 +258,7 @@ function ServiceDetail() {
           <a
             href={whatsappLink}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="service-final-cta-btn"
           >
             <MessageCircle size={18} />
