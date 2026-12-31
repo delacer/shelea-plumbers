@@ -14,7 +14,6 @@ import {
   MessageCircle,
   ShieldCheck,
   MapPin,
-  Clock3,
   AlertTriangle,
   HardHat,
 } from "lucide-react";
@@ -42,18 +41,18 @@ const services = [
     number: "01",
     title: "Emergency Plumbing",
     description:
-      "Urgent plumbing enquiries involving burst pipes, unexpected leaks and other plumbing emergencies.",
+      "Urgent plumbing enquiries involving burst pipes, unexpected leaks and other plumbing emergencies in Cape Town.",
     video: "/videos/emergency-plumbing.mp4",
     link: "/services/emergency-plumbing",
-    urgent: true
+    urgent: true,
   },
   {
     number: "02",
     title: "Leak Detection",
     description:
-      "Investigate visible leaks and plumbing problems that could cause damage to your property.",
+      "Investigate visible leaks and plumbing problems that could cause damage to your Cape Town property.",
     video: "/videos/leak-detection.mp4",
-    link: "/services/leak-detection"
+    link: "/services/leak-detection",
   },
   {
     number: "03",
@@ -61,7 +60,7 @@ const services = [
     description:
       "Get assistance with blocked sinks, slow drains and recurring drainage problems.",
     video: "/videos/blocked-drains.mp4",
-    link: "/services/blocked-drains"
+    link: "/services/blocked-drains",
   },
   {
     number: "04",
@@ -69,7 +68,7 @@ const services = [
     description:
       "Plumbing assistance with geyser-related problems, hot-water systems and connections.",
     video: "/videos/geyser-services.mp4",
-    link: "/services/geyser-services"
+    link: "/services/geyser-services",
   },
   {
     number: "05",
@@ -77,7 +76,7 @@ const services = [
     description:
       "Plumbing repairs, maintenance and installations for residential and commercial properties.",
     video: "/videos/general-plumbing.mp4",
-    link: "/services/general-plumbing"
+    link: "/services/general-plumbing",
   },
   {
     number: "06",
@@ -85,7 +84,7 @@ const services = [
     description:
       "Discuss plumbing installations and requirements for newly constructed houses and building projects.",
     video: "/videos/new-build-plumbing.mp4",
-    link: "/services/new-build-plumbing"
+    link: "/services/new-build-plumbing",
   },
   {
     number: "07",
@@ -93,8 +92,8 @@ const services = [
     description:
       "Plumbing services and installation enquiries for offices, shops and commercial premises.",
     video: "/videos/commercial-plumbing.mp4",
-    link: "/services/commercial-plumbing"
-  }
+    link: "/services/commercial-plumbing",
+  },
 ];
 
 const northernSuburbs = [
@@ -105,7 +104,7 @@ const northernSuburbs = [
   "Brackenfell",
   "Kraaifontein",
   "Kuils River",
-  "Edgemead"
+  "Edgemead",
 ];
 
 const southernSuburbs = [
@@ -116,7 +115,7 @@ const southernSuburbs = [
   "Kenilworth",
   "Plumstead",
   "Constantia",
-  "Tokai"
+  "Tokai",
 ];
 
 function ServiceVideo({ src, title }) {
@@ -158,7 +157,7 @@ function ServiceVideo({ src, title }) {
       },
       {
         rootMargin: "200px",
-        threshold: 0.1
+        threshold: 0.1,
       }
     );
 
@@ -190,10 +189,9 @@ function ServiceVideo({ src, title }) {
 function Home() {
   return (
     <main className="home-page">
-
       <SEO
-        title="24/7 Emergency Plumbers in Cape Town | Shelea Plumbers"
-        description="Need an emergency plumber in Cape Town? Shelea Plumbers is available 24/7 for plumbing emergency enquiries, leak detection, blocked drains, geysers, residential, commercial and new-build plumbing. Call or WhatsApp us."
+        title="Emergency Plumber in Cape Town | Shelea Plumbers"
+        description="Looking for an emergency plumber in Cape Town? Contact Shelea Plumbers for plumbing assistance, leak detection, blocked drains, geyser services, residential plumbing and commercial installations. Call or WhatsApp today."
       />
 
       {/* =====================================
@@ -201,16 +199,13 @@ function Home() {
       ====================================== */}
 
       <section className="home-hero" id="home">
-
         <div className="home-hero-overlay" />
 
         <div className="container home-hero-content">
-
           <div className="home-hero-text">
-
             <div className="emergency-status">
               <span className="emergency-status-dot" />
-              24/7 EMERGENCY PLUMBING ASSISTANCE
+              URGENT PLUMBING ASSISTANCE
             </div>
 
             <span className="home-eyebrow">
@@ -218,19 +213,18 @@ function Home() {
             </span>
 
             <h1>
-              PLUMBING EMERGENCY?
+              EMERGENCY PLUMBER IN CAPE TOWN?
               <span> DON'T WAIT. CALL NOW.</span>
             </h1>
 
             <p>
               Burst pipe? Water leaking? Blocked drain?
               Don't let a plumbing problem get worse.
-              Contact Shelea Plumbers any time, day or night,
-              to discuss your emergency.
+              Contact Shelea Plumbers to discuss your emergency
+              and the assistance you need.
             </p>
 
             <div className="hero-buttons">
-
               <a
                 href="tel:+27729336594"
                 className="emergency-call-btn"
@@ -256,14 +250,12 @@ function Home() {
                 REQUEST A QUOTE
                 <ArrowUpRight size={18} />
               </a>
-
             </div>
 
             <div className="hero-assurance">
-
               <div>
-                <Clock3 size={19} />
-                <span>Available 24/7</span>
+                <PhoneCall size={19} />
+                <span>Direct phone enquiries</span>
               </div>
 
               <div>
@@ -275,13 +267,10 @@ function Home() {
                 <ShieldCheck size={19} />
                 <span>Residential & commercial</span>
               </div>
-
             </div>
-
           </div>
 
           <div className="hero-emergency-card">
-
             <div className="hero-card-icon">
               <AlertTriangle size={29} />
             </div>
@@ -306,23 +295,18 @@ function Home() {
 
             <div className="hero-card-availability">
               <span className="availability-dot" />
-              24 hours · 7 days a week
+              Call or WhatsApp for assistance
             </div>
-
           </div>
-
         </div>
 
         <div className="hero-bottom-bar">
-
           <div className="container hero-bottom-content">
             <span>EMERGENCY PLUMBING</span>
-            <span>24/7 AVAILABILITY</span>
+            <span>RESIDENTIAL & COMMERCIAL</span>
             <span>CAPE TOWN & SURROUNDING AREAS</span>
           </div>
-
         </div>
-
       </section>
 
       {/* =====================================
@@ -330,11 +314,8 @@ function Home() {
       ====================================== */}
 
       <section className="emergency-problems section-padding">
-
         <div className="container">
-
           <div className="home-section-heading">
-
             <span className="home-eyebrow">
               WHEN YOU NEED HELP
             </span>
@@ -348,21 +329,26 @@ function Home() {
               Tell us what is happening so we can discuss the
               appropriate next step.
             </p>
-
           </div>
 
           <div className="emergency-problem-grid">
-
             <article className="emergency-problem-card">
               <div className="problem-icon">
                 <Droplets size={27} />
               </div>
+
               <h3>Burst Pipes</h3>
+
               <p>
                 Unexpected pipe bursts and water escaping
                 into your property.
               </p>
-              <a href={emergencyWhatsApp} target="_blank" rel="noopener noreferrer">
+
+              <a
+                href={emergencyWhatsApp}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 Get assistance <ArrowRight size={16} />
               </a>
             </article>
@@ -371,12 +357,19 @@ function Home() {
               <div className="problem-icon">
                 <AlertTriangle size={27} />
               </div>
+
               <h3>Water Leaks</h3>
+
               <p>
                 Visible leaks, dripping connections and
                 plumbing faults.
               </p>
-              <a href={emergencyWhatsApp} target="_blank" rel="noopener noreferrer">
+
+              <a
+                href={emergencyWhatsApp}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 Get assistance <ArrowRight size={16} />
               </a>
             </article>
@@ -385,34 +378,37 @@ function Home() {
               <div className="problem-icon">
                 <Wrench size={27} />
               </div>
+
               <h3>Blocked Drains</h3>
+
               <p>
                 Blocked sinks, slow drainage and
                 recurring drainage problems.
               </p>
-              <a href="/services/blocked-drains">
+
+              <Link to="/services/blocked-drains">
                 Explore service <ArrowRight size={16} />
-              </a>
+              </Link>
             </article>
 
             <article className="emergency-problem-card">
               <div className="problem-icon">
                 <Droplets size={27} />
               </div>
+
               <h3>Geyser Problems</h3>
+
               <p>
                 Hot-water issues and geyser-related
                 plumbing enquiries.
               </p>
-              <a href="/services/geyser-services">
+
+              <Link to="/services/geyser-services">
                 Explore service <ArrowRight size={16} />
-              </a>
+              </Link>
             </article>
-
           </div>
-
         </div>
-
       </section>
 
       {/* =====================================
@@ -420,22 +416,24 @@ function Home() {
       ====================================== */}
 
       <section className="urgent-banner">
-
         <div className="container urgent-banner-content">
-
           <div>
             <span>DON'T LET A PLUMBING PROBLEM GET WORSE</span>
+
             <h2>
               Need a plumber? Let's talk now.
             </h2>
+
             <p>
               Call directly or send us a WhatsApp message.
             </p>
           </div>
 
           <div className="urgent-banner-actions">
-
-            <a href="tel:+27729336594" className="urgent-banner-call">
+            <a
+              href="tel:+27729336594"
+              className="urgent-banner-call"
+            >
               <PhoneCall size={20} />
               CALL NOW
             </a>
@@ -449,11 +447,8 @@ function Home() {
               <MessageCircle size={20} />
               WHATSAPP
             </a>
-
           </div>
-
         </div>
-
       </section>
 
       {/* =====================================
@@ -461,11 +456,8 @@ function Home() {
       ====================================== */}
 
       <section className="home-services section-padding">
-
         <div className="container">
-
           <div className="home-section-heading">
-
             <span className="home-eyebrow">
               OUR PLUMBING SERVICES
             </span>
@@ -475,28 +467,24 @@ function Home() {
             </h2>
 
             <p>
-              Explore our services and contact us to discuss
-              your plumbing requirements.
+              Explore our plumbing services in Cape Town and contact
+              us to discuss your requirements.
             </p>
-
           </div>
 
           <div className="home-services-grid">
-
             {services.map((service) => (
-
               <article
                 className={`home-service-card ${
                   service.urgent ? "urgent-service-card" : ""
                 }`}
                 key={service.number}
               >
-
                 <Link
                   to={service.link}
                   className="service-image"
+                  aria-label={`Learn about ${service.title}`}
                 >
-
                   <ServiceVideo
                     src={service.video}
                     title={service.title}
@@ -511,11 +499,9 @@ function Home() {
                       EMERGENCY SERVICE
                     </span>
                   )}
-
                 </Link>
 
                 <div className="service-card-content">
-
                   <h3>{service.title}</h3>
 
                   <p>{service.description}</p>
@@ -527,13 +513,9 @@ function Home() {
                     Explore service
                     <ArrowRight size={17} />
                   </Link>
-
                 </div>
-
               </article>
-
             ))}
-
           </div>
 
           <div className="services-bottom-action">
@@ -542,9 +524,7 @@ function Home() {
               <ArrowRight size={18} />
             </Link>
           </div>
-
         </div>
-
       </section>
 
       {/* =====================================
@@ -552,11 +532,8 @@ function Home() {
       ====================================== */}
 
       <section className="home-customers section-padding">
-
         <div className="container">
-
           <div className="home-section-heading">
-
             <span className="home-eyebrow">
               WHO WE HELP
             </span>
@@ -567,15 +544,12 @@ function Home() {
 
             <p>
               From household plumbing problems to larger
-              construction and commercial projects.
+              construction and commercial projects in Cape Town.
             </p>
-
           </div>
 
           <div className="customer-cards">
-
             <article className="customer-card">
-
               <div className="customer-icon">
                 <House size={27} />
               </div>
@@ -588,15 +562,16 @@ function Home() {
                 and general plumbing.
               </p>
 
-              <Link to="/services/general-plumbing" className="home-text-link">
+              <Link
+                to="/services/general-plumbing"
+                className="home-text-link"
+              >
                 Residential plumbing
                 <ArrowRight size={17} />
               </Link>
-
             </article>
 
             <article className="customer-card">
-
               <div className="customer-icon">
                 <HardHat size={27} />
               </div>
@@ -608,15 +583,16 @@ function Home() {
                 houses, developments and construction projects.
               </p>
 
-              <Link to="/services/new-build-plumbing" className="home-text-link">
+              <Link
+                to="/services/new-build-plumbing"
+                className="home-text-link"
+              >
                 Discuss a project
                 <ArrowRight size={17} />
               </Link>
-
             </article>
 
             <article className="customer-card">
-
               <div className="customer-icon">
                 <Building2 size={27} />
               </div>
@@ -628,17 +604,16 @@ function Home() {
                 shops and other business premises.
               </p>
 
-              <Link to="/services/commercial-plumbing" className="home-text-link">
+              <Link
+                to="/services/commercial-plumbing"
+                className="home-text-link"
+              >
                 Commercial plumbing
                 <ArrowRight size={17} />
               </Link>
-
             </article>
-
           </div>
-
         </div>
-
       </section>
 
       {/* =====================================
@@ -646,11 +621,8 @@ function Home() {
       ====================================== */}
 
       <section className="home-service-areas section-padding">
-
         <div className="container">
-
           <div className="home-section-heading">
-
             <span className="home-eyebrow">
               WHERE WE OPERATE
             </span>
@@ -663,13 +635,10 @@ function Home() {
               We accept plumbing enquiries across the Northern
               and Southern Suburbs of Cape Town.
             </p>
-
           </div>
 
           <div className="service-areas-grid">
-
             <article className="service-area-card">
-
               <div className="service-area-icon">
                 <MapPin size={27} />
               </div>
@@ -696,11 +665,9 @@ function Home() {
                 Northern Suburbs coverage
                 <ArrowRight size={18} />
               </Link>
-
             </article>
 
             <article className="service-area-card">
-
               <div className="service-area-icon">
                 <MapPin size={27} />
               </div>
@@ -727,13 +694,10 @@ function Home() {
                 Southern Suburbs coverage
                 <ArrowRight size={18} />
               </Link>
-
             </article>
-
           </div>
 
           <div className="service-areas-bottom">
-
             <p>
               Not sure whether we cover your suburb?
               Ask us about service availability.
@@ -748,11 +712,8 @@ function Home() {
               <MessageCircle size={18} />
               Check service availability
             </a>
-
           </div>
-
         </div>
-
       </section>
 
       {/* =====================================
@@ -760,11 +721,8 @@ function Home() {
       ====================================== */}
 
       <section className="home-approach section-padding">
-
         <div className="container approach-grid">
-
           <div className="approach-content">
-
             <span className="home-eyebrow">
               GET STARTED
             </span>
@@ -779,44 +737,41 @@ function Home() {
             </p>
 
             <div className="approach-item">
-
               <span>01</span>
 
               <div>
                 <h3>Tell us what's happening</h3>
+
                 <p>
                   Describe your plumbing problem or
                   installation requirements.
                 </p>
               </div>
-
             </div>
 
             <div className="approach-item">
-
               <span>02</span>
 
               <div>
                 <h3>Share your location</h3>
+
                 <p>
                   Tell us your suburb and property type.
                 </p>
               </div>
-
             </div>
 
             <div className="approach-item">
-
               <span>03</span>
 
               <div>
                 <h3>Discuss the next step</h3>
+
                 <p>
                   Our team can discuss your requirements
                   and the appropriate next step.
                 </p>
               </div>
-
             </div>
 
             <a
@@ -827,11 +782,9 @@ function Home() {
               CALL SHELEA PLUMBERS
               <ArrowRight size={18} />
             </a>
-
           </div>
 
           <div className="approach-image">
-
             <img
               src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1100&q=85"
               alt="Construction professional working on a building project"
@@ -839,20 +792,15 @@ function Home() {
             />
 
             <div className="approach-image-badge">
-
               <ShieldCheck size={27} />
 
               <div>
                 <strong>Every project matters</strong>
                 <span>Let's discuss your requirements</span>
               </div>
-
             </div>
-
           </div>
-
         </div>
-
       </section>
 
       {/* =====================================
@@ -860,14 +808,11 @@ function Home() {
       ====================================== */}
 
       <section className="home-final-cta">
-
         <div className="container final-cta-content">
-
           <div>
-
             <span className="final-cta-eyebrow">
               <span className="final-cta-pulse" />
-              SHELEA PLUMBERS · AVAILABLE 24/7
+              SHELEA PLUMBERS · CAPE TOWN
             </span>
 
             <h2>
@@ -883,11 +828,9 @@ function Home() {
             <strong className="final-phone-number">
               {displayPhone}
             </strong>
-
           </div>
 
           <div className="final-cta-buttons">
-
             <a
               href="tel:+27729336594"
               className="final-call-btn"
@@ -905,11 +848,8 @@ function Home() {
               <MessageCircle size={21} />
               REQUEST A QUOTE
             </a>
-
           </div>
-
         </div>
-
       </section>
 
       {/* =====================================
@@ -917,7 +857,6 @@ function Home() {
       ====================================== */}
 
       <div className="mobile-contact-bar">
-
         <a
           href="tel:+27729336594"
           className="mobile-call-btn"
@@ -937,9 +876,7 @@ function Home() {
           <MessageCircle size={21} />
           <span>WHATSAPP</span>
         </a>
-
       </div>
-
     </main>
   );
 }

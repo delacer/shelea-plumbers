@@ -1,8 +1,9 @@
 
 /* =========================================
    SHELEA PLUMBERS - EMERGENCY HOMEPAGE
-   Brand colours:
+   BRAND COLOURS:
    Navy: #082b36
+   Primary blue: #075b85
    Teal: #078b82
    Bright teal: #00a99a
    Lime: #c8ed68
@@ -11,14 +12,15 @@
 
 .home-page {
   --home-navy: #082b36;
-  --home-deep: #051f27;
+  --home-deep: #041c35;
+  --home-blue: #075b85;
   --home-teal: #078b82;
   --home-bright-teal: #00a99a;
   --home-lime: #c8ed68;
   --home-red: #d92727;
   --home-text: #344c53;
   --home-muted: #65777b;
-  --home-light: #f1f7f5;
+  --home-light: #f1f6fa;
 
   position: relative;
   width: 100%;
@@ -60,7 +62,7 @@
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  color: var(--home-teal);
+  color: var(--home-blue);
   font-size: 11px;
   font-weight: 900;
   letter-spacing: 1.8px;
@@ -119,12 +121,12 @@
   min-height: 53px;
   padding: 0 23px;
   border-radius: 7px;
-  background: var(--home-bright-teal);
+  background: var(--home-blue);
   color: #ffffff;
 }
 
 .home-page .home-primary-btn:hover {
-  background: var(--home-teal);
+  background: var(--home-navy);
   transform: translateY(-3px);
 }
 
@@ -137,18 +139,18 @@
 }
 
 .home-page .home-dark-btn:hover {
-  background: var(--home-teal);
+  background: var(--home-blue);
   transform: translateY(-3px);
 }
 
 .home-page .home-text-link {
   justify-content: flex-start;
-  color: var(--home-teal);
+  color: var(--home-blue);
   font-size: 13px;
 }
 
 .home-page .home-text-link:hover {
-  color: var(--home-bright-teal);
+  color: var(--home-teal);
   gap: 15px;
 }
 
@@ -184,10 +186,10 @@
   background:
     linear-gradient(
       90deg,
-      rgba(5, 31, 39, 0.98) 0%,
-      rgba(5, 31, 39, 0.95) 43%,
-      rgba(5, 31, 39, 0.80) 72%,
-      rgba(5, 31, 39, 0.65) 100%
+      rgba(4, 28, 53, 0.98) 0%,
+      rgba(4, 28, 53, 0.95) 43%,
+      rgba(4, 28, 53, 0.80) 72%,
+      rgba(4, 28, 53, 0.65) 100%
     );
 }
 
@@ -322,7 +324,7 @@
   padding: 0 22px;
   border: 1px solid rgba(255, 255, 255, 0.35);
   border-radius: 8px;
-  background: var(--home-teal);
+  background: var(--home-blue);
   color: #ffffff;
   font-size: 12px;
   font-weight: 900;
@@ -333,7 +335,7 @@
 }
 
 .home-page .hero-whatsapp-btn:hover {
-  background: var(--home-bright-teal);
+  background: var(--home-teal);
   transform: translateY(-3px);
 }
 
@@ -366,7 +368,7 @@
   padding: 28px;
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 13px;
-  background: rgba(5, 31, 39, 0.89);
+  background: rgba(4, 28, 53, 0.91);
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
   backdrop-filter: blur(12px);
 }
@@ -440,7 +442,7 @@
   left: 0;
   width: 100%;
   border-top: 1px solid rgba(255, 255, 255, 0.15);
-  background: rgba(3, 25, 32, 0.85);
+  background: rgba(3, 25, 45, 0.88);
 }
 
 .home-page .hero-bottom-content {
@@ -486,7 +488,7 @@
 
 .home-page .emergency-problem-card:hover {
   transform: translateY(-5px);
-  border-color: var(--home-bright-teal);
+  border-color: var(--home-blue);
   box-shadow: 0 15px 35px rgba(8, 43, 54, 0.09);
 }
 
@@ -497,8 +499,8 @@
   height: 52px;
   margin-bottom: 19px;
   border-radius: 10px;
-  background: #e4f5f1;
-  color: var(--home-teal);
+  background: #e8f2f8;
+  color: var(--home-blue);
 }
 
 .home-page .emergency-problem-card h3 {
@@ -520,7 +522,7 @@
   align-items: center;
   gap: 8px;
   margin-top: 12px;
-  color: var(--home-teal);
+  color: var(--home-blue);
   font-size: 12px;
   font-weight: 900;
 }
@@ -753,7 +755,7 @@
 
 .home-page .customer-card:hover {
   transform: translateY(-5px);
-  border-color: var(--home-bright-teal);
+  border-color: var(--home-blue);
 }
 
 .home-page .customer-icon {
@@ -762,8 +764,8 @@
   width: 55px;
   height: 55px;
   border-radius: 10px;
-  background: #e4f5f1;
-  color: var(--home-teal);
+  background: #e8f2f8;
+  color: var(--home-blue);
 }
 
 .home-page .customer-card h3 {
@@ -810,14 +812,14 @@
   height: 53px;
   margin-bottom: 20px;
   border-radius: 10px;
-  background: #e4f5f1;
-  color: var(--home-teal);
+  background: #e8f2f8;
+  color: var(--home-blue);
 }
 
 .home-page .service-area-label {
   display: block;
   margin-bottom: 9px;
-  color: var(--home-teal);
+  color: var(--home-blue);
   font-size: 10px;
   font-weight: 900;
   letter-spacing: 1.5px;
@@ -848,7 +850,7 @@
 
 .home-page .service-area-suburbs svg {
   flex-shrink: 0;
-  color: var(--home-teal);
+  color: var(--home-blue);
 }
 
 .home-page .service-areas-bottom {
@@ -967,7 +969,7 @@
 
 .home-page .approach-image-badge > svg {
   flex-shrink: 0;
-  color: var(--home-teal);
+  color: var(--home-blue);
 }
 
 .home-page .approach-image-badge strong,
@@ -995,7 +997,7 @@
   background:
     radial-gradient(
       circle at 85% 20%,
-      rgba(7, 139, 130, 0.28),
+      rgba(7, 91, 133, 0.35),
       transparent 35%
     ),
     var(--home-navy);
@@ -1091,12 +1093,12 @@
 }
 
 .home-page .final-whatsapp-btn {
-  background: var(--home-teal);
+  background: var(--home-blue);
   color: #ffffff;
 }
 
 .home-page .final-whatsapp-btn:hover {
-  background: var(--home-bright-teal);
+  background: var(--home-teal);
   transform: translateY(-3px);
 }
 
@@ -1113,7 +1115,6 @@
 ========================================= */
 
 @media (max-width: 1000px) {
-
   .home-page .home-hero-content {
     grid-template-columns: minmax(0, 1fr) 250px;
     gap: 30px;
@@ -1140,7 +1141,6 @@
   .home-page .approach-grid {
     gap: 35px;
   }
-
 }
 
 /* =========================================
@@ -1148,7 +1148,6 @@
 ========================================= */
 
 @media (max-width: 700px) {
-
   .home-page {
     padding-bottom: 76px;
   }
@@ -1172,9 +1171,9 @@
   .home-page .home-hero-overlay {
     background: linear-gradient(
       180deg,
-      rgba(5, 31, 39, 0.97) 0%,
-      rgba(5, 31, 39, 0.95) 55%,
-      rgba(5, 31, 39, 0.90) 100%
+      rgba(4, 28, 53, 0.97) 0%,
+      rgba(4, 28, 53, 0.95) 55%,
+      rgba(4, 28, 53, 0.90) 100%
     );
   }
 
@@ -1461,9 +1460,8 @@
   }
 
   .home-page .mobile-whatsapp-btn {
-    background: var(--home-teal);
+    background: var(--home-blue);
   }
-
 }
 
 /* =========================================
@@ -1471,7 +1469,6 @@
 ========================================= */
 
 @media (max-width: 380px) {
-
   .home-page .container {
     width: calc(100% - 28px);
   }
@@ -1500,7 +1497,6 @@
   .home-page .mobile-contact-bar a {
     font-size: 10px;
   }
-
 }
 
 /* =========================================
@@ -1508,7 +1504,6 @@
 ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
-
   .home-page *,
   .home-page *::before,
   .home-page *::after {
@@ -1517,15 +1512,13 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-
 }
 
-
-
-/* SHELEA - REFINED HERO PROPORTIONS */
+/* =========================================
+   REFINED HERO PROPORTIONS
+========================================= */
 
 @media (min-width: 1001px) {
-
   .home-page .home-hero {
     height: auto;
     min-height: clamp(550px, calc(100svh - 88px), 650px);
@@ -1622,7 +1615,6 @@
 ========================================= */
 
 @media (min-width: 1001px) and (max-width: 1200px) {
-
   .home-page .home-hero-content {
     gap: 30px;
     grid-template-columns: minmax(0, 1fr) 280px;
@@ -1631,7 +1623,6 @@
   .home-page .home-hero h1 {
     font-size: 48px;
   }
-
 }
 
 /* =========================================
@@ -1639,7 +1630,6 @@
 ========================================= */
 
 @media (max-width: 1000px) {
-
   .home-page .home-hero {
     height: auto;
     min-height: 0;
@@ -1649,14 +1639,11 @@
   .home-page .home-hero-content {
     min-height: 0;
   }
-
 }
 
 @media (max-width: 700px) {
-
   .home-page .home-hero-content {
     padding-top: 45px;
     padding-bottom: 100px;
   }
-
 }
