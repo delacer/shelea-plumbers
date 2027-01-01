@@ -128,9 +128,9 @@ function Home() {
   return (
     <main className="home-page">
       <SEO
-        title="Emergency Plumber in Cape Town | Shelea Plumbers"
-        description="Looking for an emergency plumber in Cape Town? Contact Shelea Plumbers for plumbing assistance, leak detection, blocked drains, geyser services, residential plumbing and commercial installations. Call or WhatsApp today."
-      />
+  title="Plumber in Cape Town | Emergency & Commercial Plumbing | Shelea Plumbers"
+  description="Need a plumber in Cape Town? Contact Shelea Plumbers for emergency plumbing, burst pipes, leak detection, blocked drains, geyser services, commercial plumbing and new-build installations. Call or WhatsApp to discuss your plumbing requirements."
+/>
 
       {/* =====================================
           EMERGENCY HERO
@@ -282,13 +282,9 @@ function Home() {
                 into your property.
               </p>
 
-              <a
-                href={emergencyWhatsApp}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Get assistance <ArrowRight size={16} />
-              </a>
+              <Link to="/services/emergency-plumbing">
+  Explore emergency plumbing <ArrowRight size={16} />
+</Link>
             </article>
 
             <article className="emergency-problem-card">
@@ -303,13 +299,9 @@ function Home() {
                 plumbing faults.
               </p>
 
-              <a
-                href={emergencyWhatsApp}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Get assistance <ArrowRight size={16} />
-              </a>
+              <Link to="/services/leak-detection">
+  Explore leak detection <ArrowRight size={16} />
+</Link>
             </article>
 
             <article className="emergency-problem-card">
@@ -546,12 +538,12 @@ function Home() {
               </p>
 
               <Link
-                to="/services/commercial-plumbing"
-                className="home-text-link"
-              >
-                Commercial plumbing
-                <ArrowRight size={17} />
-              </Link>
+  to="/services/commercial-plumbing"
+  className="home-text-link"
+>
+  Explore commercial plumbing
+  <ArrowRight size={17} />
+</Link>
             </article>
           </div>
         </div>
@@ -671,7 +663,10 @@ function Home() {
             <h2>
               Getting plumbing assistance starts with one call.
             </h2>
-
+            <p className="approach-about-link">
+  Learn more about{" "}
+  <Link to="/about">Shelea Plumbers and our approach</Link>.
+</p>
             <p>
               Give us the information we need to understand
               your plumbing problem or project.

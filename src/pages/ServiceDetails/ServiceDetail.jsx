@@ -31,9 +31,10 @@ function ServiceDetail() {
   }
 
   const whatsappMessage = encodeURIComponent(
-    `Hello Shelea Plumbers, I would like to enquire about ${service.title}. My suburb is:`
-  );
-
+  serviceSlug === "commercial-plumbing"
+    ? "Hello Shelea Plumbers, I would like to request a commercial plumbing quotation.\n\nBusiness/property type:\nProject suburb:\nType of plumbing work required:\nProject size or details:\nIs this urgent or planned work?\n"
+    : `Hello Shelea Plumbers, I would like to enquire about ${service.title}. My suburb is:`
+);
   const whatsappLink = `https://wa.me/27729336594?text=${whatsappMessage}`;
 
   return (

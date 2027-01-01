@@ -345,59 +345,66 @@ const serviceData = {
 
   "commercial-plumbing": {
     title: "Commercial Plumbing",
-    heading: "Commercial Plumbers in Cape Town",
+    heading: "Commercial Plumbing Services in Cape Town",
     eyebrow: "BUSINESS & COMMERCIAL PROPERTY PLUMBING",
     description:
-      "Looking for commercial plumbers in Cape Town? Contact Shelea Plumbers about office plumbing, retail plumbing, leaking pipes, drainage problems, installations and commercial building projects.",
+  "Looking for commercial plumbing services in Cape Town? Contact Shelea Plumbers about office and retail plumbing, leaking pipes, blocked drains, commercial installations, maintenance requirements and business property plumbing projects.",
     image: "/images/commercial-services.jpeg",
     introTitle: "Plumbing requirements for businesses and commercial properties",
     intro:
       "A plumbing problem in a business premises can disrupt daily operations, affect staff and customers and create unnecessary inconvenience. Offices, retail shops and other commercial properties have different plumbing requirements depending on their size, layout and use. Shelea Plumbers welcomes enquiries about commercial plumbing repairs, installation requirements and planned projects in Cape Town.",
     problems: [
-      "Leaking pipes and plumbing connections in business premises",
-      "Blocked sinks and commercial drainage problems",
-      "Damaged taps, toilets and plumbing fixtures",
-      "Water supply problems affecting business operations",
-      "Plumbing installations for new commercial premises",
-      "General plumbing maintenance requirements"
-    ],
+  "Leaking pipes and damaged plumbing connections in commercial buildings",
+  "Blocked sinks, toilets and drainage problems affecting business premises",
+  "Faulty taps, toilets and commercial plumbing fixtures",
+  "Water supply problems disrupting business operations",
+  "Plumbing requirements for newly constructed commercial properties",
+  "Plumbing repairs and maintenance enquiries from property managers",
+  "Commercial plumbing requirements for renovations and property upgrades"
+],
     scope: [
-      "Office plumbing repair enquiries",
-      "Retail shop and business premises plumbing",
-      "Commercial pipework and connection requirements",
-      "Commercial drainage enquiries",
-      "Plumbing installations for new business premises",
-      "Planned commercial plumbing project discussions"
-    ],
+  "Office and corporate building plumbing enquiries",
+  "Retail shops and commercial premises plumbing",
+  "Commercial water pipework and plumbing connections",
+  "Commercial drainage and blocked drain enquiries",
+  "New commercial building plumbing installations",
+  "Commercial property renovations and plumbing upgrades",
+  "Planned plumbing repairs and maintenance discussions"
+],
     process:
-      "Tell us the type of commercial property, its Cape Town suburb, the nature of the plumbing problem and whether you need an urgent repair or a planned installation. For larger projects, provide available drawings and an overview of the required work.",
+  "To help us understand your commercial plumbing requirements, provide your business or property type, Cape Town suburb, the plumbing work required and whether the project is urgent or planned. For larger installations or construction projects, include available drawings, project details and an estimated timeline. Shelea Plumbers can then discuss the requirements and the next steps with you.",
     faqs: [
-      {
-        question: "What types of commercial properties can contact Shelea Plumbers?",
-        answer:
-          "Offices, retail shops, business premises and other commercial property owners or managers can enquire about their plumbing requirements."
-      },
-      {
-        question: "Can you discuss plumbing installations for new commercial buildings?",
-        answer:
-          "Yes. Businesses, builders and developers can contact Shelea Plumbers to discuss plumbing requirements for new commercial properties and construction projects."
-      },
-      {
-        question: "What should I include in a commercial plumbing enquiry?",
-        answer:
-          "Provide the business location, property type, description of the plumbing issue and the work you need. For larger projects, include drawings and relevant project details."
-      },
-      {
-        question: "Can businesses enquire about blocked drains and leaking pipes?",
-        answer:
-          "Yes. You can contact Shelea Plumbers about drainage problems, leaking pipes, plumbing connections and other plumbing concerns affecting commercial premises."
-      },
-      {
-        question: "Do you accept planned commercial plumbing projects?",
-        answer:
-          "You can enquire about planned repairs, installations and other commercial plumbing requirements. The project scope, availability and proposed work will need to be discussed and confirmed."
-      }
-    ],
+  {
+    question: "What types of commercial properties can enquire?",
+    answer:
+      "Offices, retail shops, business premises and property managers can contact Shelea Plumbers to discuss their commercial plumbing requirements."
+  },
+  {
+    question: "Can I enquire about plumbing for a new commercial building?",
+    answer:
+      "Yes. Builders, contractors and property developers can enquire about plumbing requirements for new commercial construction projects in Cape Town."
+  },
+  {
+    question: "Do you handle commercial plumbing repairs?",
+    answer:
+      "You can enquire about leaking pipes, blocked drains, damaged fixtures, water supply problems and other plumbing issues affecting business premises."
+  },
+  {
+    question: "Can I request a quotation for a commercial plumbing project?",
+    answer:
+      "Yes. Provide your property type, project location, description of the required work and any available project drawings so the requirements can be discussed."
+  },
+  {
+    question: "What information should I provide for a commercial plumbing enquiry?",
+    answer:
+      "Include your business or property type, Cape Town suburb, plumbing requirements, project size and whether the work is urgent or planned."
+  },
+  {
+    question: "Can I enquire about plumbing for commercial renovations?",
+    answer:
+      "Yes. You can contact Shelea Plumbers to discuss plumbing requirements for commercial property renovations and upgrades. The scope and availability will need to be confirmed."
+  }
+],
     related: ["general-plumbing", "blocked-drains", "new-build-plumbing"]
   }
 };
