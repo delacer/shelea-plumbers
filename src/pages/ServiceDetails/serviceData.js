@@ -6,8 +6,7 @@ const serviceData = {
     eyebrow: "RESIDENTIAL & COMMERCIAL PLUMBING",
     description:
       "Looking for a plumber in Cape Town? Contact Shelea Plumbers about leaking taps, damaged pipes, plumbing repairs, fixture installations and general plumbing maintenance.",
-    image:
-      "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1800&q=85",
+    image: "/images/general-plumbing.jpeg",
     introTitle: "Reliable plumbing solutions for your property",
     intro:
       "Working plumbing systems are essential for comfortable homes and properly functioning businesses. From leaking taps and damaged pipe connections to plumbing fixture installations, even small problems can become disruptive if left unattended. Shelea Plumbers welcomes enquiries about residential and commercial plumbing requirements throughout Cape Town. Tell us what needs attention so we can discuss the appropriate next step.",
@@ -60,8 +59,7 @@ const serviceData = {
     eyebrow: "URGENT PLUMBING PROBLEMS",
     description:
       "Need an emergency plumber in Cape Town? Contact Shelea Plumbers about burst pipes, sudden water leaks, serious plumbing failures and urgent property plumbing problems.",
-    image:
-      "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=1800&q=85",
+    image: "/images/hero.jpeg",
     introTitle: "Urgent plumbing problems need prompt attention",
     intro:
       "A burst pipe, uncontrolled leak or sudden plumbing failure can cause water damage and disrupt everyday activities. Acting quickly can help limit further damage. Contact Shelea Plumbers, explain what has happened and provide your location. We can discuss the problem and confirm availability and the appropriate next step.",
@@ -119,8 +117,7 @@ const serviceData = {
     eyebrow: "IDENTIFYING WATER LEAKS",
     description:
       "Suspect a water leak in your Cape Town property? Contact Shelea Plumbers about leaking pipes, damp walls, unexplained water accumulation and suspected concealed plumbing leaks.",
-    image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=85",
+    image: "/images/leak-detection.jpeg",
     introTitle: "Find out what may be causing your water leak",
     intro:
       "Not every water leak is immediately visible. Some plumbing leaks appear as damp patches, peeling paint, unexplained moisture or unusual changes in water consumption. Identifying the source of a suspected leak is an important step towards addressing the problem. Tell Shelea Plumbers what you have noticed, where it is happening and when it started so the appropriate investigation can be discussed.",
@@ -178,8 +175,7 @@ const serviceData = {
     eyebrow: "DRAIN CLEANING & BLOCKAGE PROBLEMS",
     description:
       "Looking for help with a blocked drain in Cape Town? Contact Shelea Plumbers about blocked sinks, slow drains, recurring blockages, overflowing fixtures and drainage problems.",
-    image:
-      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1800&q=85",
+    image: "/images/blocked-drain.jpeg",
     introTitle: "Get help with slow, blocked and overflowing drains",
     intro:
       "Blocked drains can make kitchens, bathrooms and business premises difficult to use. A sink that drains slowly, water backing up through a fixture or recurring unpleasant smells may indicate a drainage problem. The cause can range from accumulated grease and debris to other obstructions within the drainage system. Describe the affected drain and the symptoms so Shelea Plumbers can discuss the appropriate next step.",
@@ -237,8 +233,7 @@ const serviceData = {
     eyebrow: "GEYSER & HOT-WATER PLUMBING",
     description:
       "Need help with a geyser problem in Cape Town? Contact Shelea Plumbers about geyser leaks, hot-water supply concerns, plumbing connections and geyser installation requirements.",
-    image:
-      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1800&q=85",
+    image: "/images/gyser-services.jpeg",
     introTitle: "Plumbing assistance for geyser and hot-water concerns",
     intro:
       "Hot water is an important part of everyday home and business activities. Geyser-related problems can involve leaking connections, water supply issues, installation requirements or changes in hot-water availability. Explain what you are experiencing and provide details about your geyser so Shelea Plumbers can discuss the relevant plumbing requirements.",
@@ -296,8 +291,7 @@ const serviceData = {
     eyebrow: "NEW CONSTRUCTION & BUILDING PROJECTS",
     description:
       "Planning a new house in Cape Town? Contact Shelea Plumbers to discuss new-build plumbing requirements, water supply pipework, drainage layouts, bathroom installations and construction projects.",
-    image:
-      "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1800&q=85",
+    image: "/images/new-house-plumbing.jpeg",
     introTitle: "Plan your new property's plumbing from the beginning",
     intro:
       "A new building project requires careful planning of its water supply, drainage and plumbing installations. Getting these requirements considered during construction helps ensure the plumbing layout is suitable for the property's intended use. Shelea Plumbers welcomes enquiries from homeowners, builders and developers planning new houses and other construction projects in Cape Town. Share your drawings, project location and construction stage so the proposed plumbing work can be discussed.",
@@ -355,8 +349,7 @@ const serviceData = {
     eyebrow: "BUSINESS & COMMERCIAL PROPERTY PLUMBING",
     description:
       "Looking for commercial plumbers in Cape Town? Contact Shelea Plumbers about office plumbing, retail plumbing, leaking pipes, drainage problems, installations and commercial building projects.",
-    image:
-      "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1800&q=85",
+    image: "/images/commercial-services.jpeg",
     introTitle: "Plumbing requirements for businesses and commercial properties",
     intro:
       "A plumbing problem in a business premises can disrupt daily operations, affect staff and customers and create unnecessary inconvenience. Offices, retail shops and other commercial properties have different plumbing requirements depending on their size, layout and use. Shelea Plumbers welcomes enquiries about commercial plumbing repairs, installation requirements and planned projects in Cape Town.",

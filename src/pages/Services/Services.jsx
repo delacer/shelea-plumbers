@@ -22,9 +22,8 @@ const services = [
       "Plumbing repairs, maintenance and installations for residential and commercial properties.",
     slug: "general-plumbing",
     icon: Droplets,
-    image:
-      "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=900&q=85",
-    imageAlt: "Plumber carrying out general plumbing work"
+    image: "/images/general-plumbing.jpeg",
+    imageAlt: "Shelea Plumbers general plumbing work"
   },
   {
     number: "02",
@@ -33,9 +32,8 @@ const services = [
       "Enquiries about urgent plumbing problems, including burst pipes and unexpected leaks.",
     slug: "emergency-plumbing",
     icon: AlertCircle,
-    image:
-      "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=900&q=85",
-    imageAlt: "Plumbing equipment used for plumbing repairs"
+    image: "/images/hero.jpeg",
+    imageAlt: "Shelea Plumbers emergency plumbing work"
   },
   {
     number: "03",
@@ -44,9 +42,8 @@ const services = [
       "Investigating visible leaks and plumbing problems that could damage your property.",
     slug: "leak-detection",
     icon: Search,
-    image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85",
-    imageAlt: "Residential property requiring plumbing maintenance"
+    image: "/images/leak-detection.jpeg",
+    imageAlt: "Shelea Plumbers leak detection work"
   },
   {
     number: "04",
@@ -55,9 +52,8 @@ const services = [
       "Enquiries about blocked sinks, slow drains and recurring drainage problems.",
     slug: "blocked-drains",
     icon: Waves,
-    image:
-      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=85",
-    imageAlt: "Bathroom drainage and plumbing installation"
+    image: "/images/blocked-drain.jpeg",
+    imageAlt: "Shelea Plumbers blocked drain services"
   },
   {
     number: "05",
@@ -66,9 +62,8 @@ const services = [
       "Geyser-related plumbing, hot-water problems and installation enquiries.",
     slug: "geyser-services",
     icon: Thermometer,
-    image:
-      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85",
-    imageAlt: "Residential property interior"
+    image: "/images/gyser-services.jpeg",
+    imageAlt: "Shelea Plumbers geyser services"
   },
   {
     number: "06",
@@ -77,9 +72,8 @@ const services = [
       "Plumbing requirements for newly constructed houses and building projects.",
     slug: "new-build-plumbing",
     icon: HardHat,
-    image:
-      "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=85",
-    imageAlt: "Building construction project"
+    image: "/images/new-house-plumbing.jpeg",
+    imageAlt: "Shelea Plumbers new-build plumbing work"
   },
   {
     number: "07",
@@ -88,9 +82,8 @@ const services = [
       "Plumbing services and installation enquiries for offices, shops and commercial properties.",
     slug: "commercial-plumbing",
     icon: Building2,
-    image:
-      "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=900&q=85",
-    imageAlt: "Professional plumbing installation work"
+    image: "/images/commercial-services.jpeg",
+    imageAlt: "Shelea Plumbers commercial plumbing work"
   }
 ];
 

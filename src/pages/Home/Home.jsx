@@ -1,6 +1,5 @@
 
 import { Link } from "react-router-dom";
-import { useEffect, useRef } from "react";
 
 import {
   ArrowRight,
@@ -42,7 +41,8 @@ const services = [
     title: "Emergency Plumbing",
     description:
       "Urgent plumbing enquiries involving burst pipes, unexpected leaks and other plumbing emergencies in Cape Town.",
-    video: "/videos/emergency-plumbing.mp4",
+    image: "/images/hero.jpeg",
+    imageAlt: "Shelea Plumbers emergency plumbing work",
     link: "/services/emergency-plumbing",
     urgent: true,
   },
@@ -51,7 +51,8 @@ const services = [
     title: "Leak Detection",
     description:
       "Investigate visible leaks and plumbing problems that could cause damage to your Cape Town property.",
-    video: "/videos/leak-detection.mp4",
+    image: "/images/leak-detection.jpeg",
+    imageAlt: "Shelea Plumbers leak detection work",
     link: "/services/leak-detection",
   },
   {
@@ -59,7 +60,8 @@ const services = [
     title: "Blocked Drains",
     description:
       "Get assistance with blocked sinks, slow drains and recurring drainage problems.",
-    video: "/videos/blocked-drains.mp4",
+    image: "/images/blocked-drain.jpeg",
+    imageAlt: "Shelea Plumbers blocked drain work",
     link: "/services/blocked-drains",
   },
   {
@@ -67,7 +69,8 @@ const services = [
     title: "Geyser Services",
     description:
       "Plumbing assistance with geyser-related problems, hot-water systems and connections.",
-    video: "/videos/geyser-services.mp4",
+    image: "/images/gyser-services.jpeg",
+    imageAlt: "Shelea Plumbers geyser services",
     link: "/services/geyser-services",
   },
   {
@@ -75,7 +78,8 @@ const services = [
     title: "General Plumbing",
     description:
       "Plumbing repairs, maintenance and installations for residential and commercial properties.",
-    video: "/videos/general-plumbing.mp4",
+    image: "/images/general-plumbing.jpeg",
+    imageAlt: "Shelea Plumbers general plumbing work",
     link: "/services/general-plumbing",
   },
   {
@@ -83,7 +87,8 @@ const services = [
     title: "New-Build Plumbing",
     description:
       "Discuss plumbing installations and requirements for newly constructed houses and building projects.",
-    video: "/videos/new-build-plumbing.mp4",
+    image: "/images/new-house-plumbing.jpeg",
+    imageAlt: "Shelea Plumbers new-build plumbing work",
     link: "/services/new-build-plumbing",
   },
   {
@@ -91,7 +96,8 @@ const services = [
     title: "Commercial Plumbing",
     description:
       "Plumbing services and installation enquiries for offices, shops and commercial premises.",
-    video: "/videos/commercial-plumbing.mp4",
+    image: "/images/commercial-services.jpeg",
+    imageAlt: "Shelea Plumbers commercial plumbing work",
     link: "/services/commercial-plumbing",
   },
 ];
@@ -117,74 +123,6 @@ const southernSuburbs = [
   "Constantia",
   "Tokai",
 ];
-
-function ServiceVideo({ src, title }) {
-  const videoRef = useRef(null);
-
-  useEffect(() => {
-    const video = videoRef.current;
-
-    if (!video) return;
-
-    const source = video.querySelector("source");
-
-    if (!source) return;
-
-    const reducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
-
-    const loadVideo = () => {
-      if (!source.src && source.dataset.src) {
-        source.src = source.dataset.src;
-        video.load();
-      }
-    };
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            loadVideo();
-
-            if (!reducedMotion) {
-              video.play().catch(() => {});
-            }
-          } else {
-            video.pause();
-          }
-        });
-      },
-      {
-        rootMargin: "200px",
-        threshold: 0.1,
-      }
-    );
-
-    observer.observe(video);
-
-    return () => {
-      observer.disconnect();
-      video.pause();
-    };
-  }, []);
-
-  return (
-    <video
-      ref={videoRef}
-      className="service-video"
-      muted
-      loop
-      playsInline
-      preload="none"
-      controls={false}
-      aria-label={`${title} plumbing service footage`}
-    >
-      <source data-src={src} type="video/mp4" />
-      Your browser does not support video.
-    </video>
-  );
-}
 
 function Home() {
   return (
@@ -485,9 +423,12 @@ function Home() {
                   className="service-image"
                   aria-label={`Learn about ${service.title}`}
                 >
-                  <ServiceVideo
-                    src={service.video}
-                    title={service.title}
+                  <img
+                    src={service.image}
+                    alt={service.imageAlt}
+                    className="service-image-photo"
+                    loading="lazy"
+                    decoding="async"
                   />
 
                   <span className="service-number">
@@ -786,9 +727,10 @@ function Home() {
 
           <div className="approach-image">
             <img
-              src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1100&q=85"
-              alt="Construction professional working on a building project"
+              src="/images/about-hero.jpeg"
+              alt="Shelea Plumbers plumbing project"
               loading="lazy"
+              decoding="async"
             />
 
             <div className="approach-image-badge">

@@ -13,7 +13,7 @@
   min-height: 460px;
   display: flex;
   align-items: center;
-  background: #082b36 url("https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1800&q=85") center/cover no-repeat;
+  background: #082b36 url("./service-hero.jpeg") center/cover no-repeat;
   overflow: hidden;
 }
 
